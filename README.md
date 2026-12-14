@@ -7,3 +7,7 @@
 - Health and damage system
 - Inventory system
 - Gameplay testing
+
+
+
+This project is developed using Python.
