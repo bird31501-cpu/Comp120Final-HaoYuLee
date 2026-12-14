@@ -11,3 +11,9 @@
 
 
 This project is developed using Python.
+
+
+## Contact Information
+
+- Developer: HaoYu Lee
+- College: Centennial College
